@@ -1281,3 +1281,894 @@ textarea:focus-visible {
         animation-duration: 0.01ms !important;
     }
 }
+
+/* =========================================
+   AHT PORTFOLIO — NEW WHITE & GOLD DESIGN
+   ========================================= */
+
+/* 1. NEW COLOUR THEME */
+
+:root {
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --surface-light: #faf8f3;
+
+    --gold: #bd902f;
+    --gold-light: #a87919;
+
+    --white: #252525;
+    --muted: #666666;
+    --border: #e9e2d4;
+
+    --container: 1180px;
+    --radius: 14px;
+    --transition: 0.3s ease;
+}
+
+/* 2. GENERAL DESIGN */
+
+html,
+body,
+main {
+    background: #ffffff;
+    color: #252525;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1, h2, h3, h4 {
+    color: #252525;
+}
+
+p {
+    color: #666666;
+}
+
+a {
+    color: #a87919;
+}
+
+a:hover {
+    color: #bd902f;
+}
+
+::selection {
+    background: #bd902f;
+    color: #ffffff;
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+.section-border {
+    border-color: #e9e2d4;
+}
+
+/* 3. NAVIGATION */
+
+.header {
+    background: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid #eee8dc;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.035);
+}
+
+.navbar {
+    min-height: 82px;
+}
+
+.logo {
+    color: #252525;
+    font-size: 2rem;
+}
+
+.logo span {
+    color: #bd902f;
+}
+
+.nav-links a {
+    color: #444444;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #bd902f;
+}
+
+.nav-button {
+    background: #bd902f;
+    border-color: #bd902f;
+    color: #ffffff;
+    border-radius: 6px;
+}
+
+.nav-button:hover {
+    background: #a87919;
+    color: #ffffff;
+}
+
+.menu-toggle {
+    color: #a87919;
+    border-color: #e9e2d4;
+}
+
+/* 4. BUTTONS */
+
+.button-gold,
+.button-primary,
+.btn {
+    background: #bd902f;
+    border-color: #bd902f;
+    color: #ffffff;
+}
+
+.button-gold:hover,
+.button-primary:hover,
+.btn:hover {
+    background: #a87919;
+    border-color: #a87919;
+    color: #ffffff;
+}
+
+.button-outline,
+.button-secondary,
+.btn-outline {
+    background: transparent;
+    border-color: #bd902f;
+    color: #a87919;
+}
+
+.button-outline:hover,
+.button-secondary:hover,
+.btn-outline:hover {
+    background: #bd902f;
+    color: #ffffff;
+}
+
+.text-link {
+    color: #a87919;
+}
+
+.text-link:hover {
+    color: #bd902f;
+}
+
+/* 5. HERO SECTION */
+
+.hero {
+    padding-top: 95px;
+    padding-bottom: 95px;
+    gap: 65px;
+}
+
+.hero-content .eyebrow,
+.eyebrow {
+    color: #a87919;
+}
+
+.eyebrow-line {
+    display: inline-block;
+    width: 32px;
+    height: 2px;
+    margin-right: 8px;
+    vertical-align: middle;
+    background: #bd902f;
+}
+
+.hero-content h1 {
+    color: #252525;
+}
+
+.hero-content h1 span {
+    color: #bd902f;
+}
+
+.hero-subtitle {
+    font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+    font-weight: 600;
+    margin: 10px 0 18px;
+    color: #444444;
+}
+
+.hero-description {
+    color: #666666;
+    line-height: 1.9;
+}
+
+.hero-buttons {
+    margin-top: 30px;
+}
+
+/* 6. PROFILE IMAGE */
+
+.hero-visual {
+    max-width: 440px;
+}
+
+.visual-glow {
+    background: rgba(189, 144, 47, 0.15);
+    filter: blur(85px);
+}
+
+.profile-frame {
+    background: #f7f3e9;
+    border: 3px solid #bd902f;
+    border-radius: 20px;
+    box-shadow: 0 20px 45px rgba(120, 91, 35, 0.13);
+}
+
+.profile-caption {
+    position: absolute;
+    bottom: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    width: max-content;
+    max-width: 90%;
+    padding: 12px 18px;
+    background: #ffffff;
+    color: #333333;
+    border: 1px solid #e9e2d4;
+    border-radius: 7px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.caption-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #bd902f;
+}
+
+/* 7. SOCIAL LINKS */
+
+.hero-socials {
+    margin-top: 35px;
+}
+
+.hero-socials > span,
+.footer-socials > p {
+    display: block;
+    margin-bottom: 12px;
+    color: #888888;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1.7px;
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.social-links a,
+.footer-socials a {
+    color: #555555;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover,
+.footer-socials a:hover {
+    color: #bd902f;
+}
+
+/* 8. SERVICES PREVIEW */
+
+.services-preview {
+    background: #faf8f3;
+    border-top: 1px solid #eee8dc;
+    border-bottom: 1px solid #eee8dc;
+}
+
+.section-label {
+    color: #a87919;
+}
+
+.section-intro h2 span,
+.why-content h2 span {
+    color: #bd902f;
+}
+
+.service-card,
+.service-item {
+    background: #ffffff;
+    border: 1px solid #eee8dc;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.035);
+}
+
+.service-card:hover,
+.service-item:hover {
+    border-color: #bd902f;
+    box-shadow: 0 12px 30px rgba(189, 144, 47, 0.1);
+}
+
+.service-icon {
+    color: #bd902f;
+}
+
+.service-card h3,
+.service-item h3 {
+    color: #252525;
+}
+
+.service-card p,
+.service-item p {
+    color: #666666;
+}
+
+/* 9. FEATURED PROJECT */
+
+.featured-section {
+    padding-top: 95px;
+    padding-bottom: 95px;
+}
+
+.featured-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.featured-heading h2 {
+    margin-top: 12px;
+}
+
+.featured-heading h2 span,
+.featured-project h3 {
+    color: #bd902f;
+}
+
+.featured-project {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #eee8dc;
+    border-radius: 15px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.055);
+}
+
+.featured-image-link {
+    display: block;
+    height: 100%;
+    min-height: 310px;
+    overflow: hidden;
+    background: #f5f2eb;
+}
+
+.featured-image-link img {
+    width: 100%;
+    height: 100%;
+    min-height: 310px;
+    object-fit: cover;
+    border-radius: 0;
+    transition: transform 0.5s ease;
+}
+
+.featured-image-link:hover img {
+    transform: scale(1.04);
+}
+
+.featured-project-content {
+    padding: 40px;
+}
+
+.featured-project-content h3 {
+    font-size: 2rem;
+    margin: 15px 0;
+}
+
+.featured-project-content p:not(.project-category) {
+    line-height: 1.9;
+}
+
+.project-category {
+    color: #a87919;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* 10. MOTIVATION SECTION */
+
+.why-section {
+    border-top: 1px solid #eee8dc;
+}
+
+.why-content h2 {
+    color: #252525;
+}
+
+.why-content blockquote {
+    background: #faf8f3;
+    border-left: 3px solid #bd902f;
+    color: #555555;
+}
+
+.why-point {
+    background: #ffffff;
+    border: 1px solid #eee8dc;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.035);
+}
+
+.why-point:hover {
+    border-color: #bd902f;
+}
+
+.why-point span {
+    color: #bd902f;
+}
+
+.why-point h3 {
+    color: #252525;
+}
+
+.why-point p {
+    color: #666666;
+}
+
+/* 11. HOMEPAGE CALL TO ACTION */
+
+.home-cta {
+    padding: 85px 6%;
+    text-align: center;
+    background: #faf8f3;
+    border-top: 1px solid #eee8dc;
+    border-bottom: 1px solid #eee8dc;
+}
+
+.home-cta-content {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.home-cta h2 {
+    margin: 15px 0;
+    color: #252525;
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.home-cta h2 span {
+    color: #bd902f;
+}
+
+.home-cta p:not(.section-label) {
+    max-width: 600px;
+    margin: 0 auto 25px;
+}
+
+/* 12. OTHER PAGE CARDS */
+
+.project-card,
+.project-item,
+.card,
+.contact-details,
+.contact-form-card {
+    background: #ffffff;
+    border-color: #eee8dc;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.045);
+}
+
+.project-card:hover,
+.project-item:hover,
+.card:hover {
+    border-color: #bd902f;
+}
+
+.project-info h3 {
+    color: #252525;
+}
+
+.project-info p {
+    color: #666666;
+}
+
+.project-category,
+.project-tag,
+.project-arrow {
+    color: #a87919;
+}
+
+.project-tag {
+    background: #faf4e5;
+}
+
+.project-link {
+    background: #bd902f;
+    color: #ffffff;
+}
+
+.project-link:hover {
+    background: #a87919;
+    color: #ffffff;
+}
+
+.skills span,
+.skill,
+.skills-list li {
+    background: #faf8f3;
+    border-color: #e9e2d4;
+    color: #a87919;
+}
+
+/* 13. CONTACT PAGE */
+
+.contact-details h2,
+.contact-form-card h2 {
+    color: #252525;
+}
+
+.contact-details p,
+.form-description {
+    color: #666666;
+}
+
+.contact-detail-item h3 {
+    color: #252525;
+}
+
+.contact-detail-icon {
+    background: #faf4e5;
+    border-color: #eee3ca;
+    color: #a87919;
+}
+
+.contact-note {
+    background: #faf8f3;
+    border-left-color: #bd902f;
+}
+
+.contact-note span {
+    color: #a87919;
+}
+
+.form-group label {
+    color: #333333;
+}
+
+input,
+textarea,
+select {
+    background: #ffffff;
+    color: #252525;
+    border-color: #ded8cc;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #bd902f;
+    box-shadow: 0 0 0 3px rgba(189, 144, 47, 0.12);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #999999;
+}
+
+.form-notice,
+.form-status {
+    color: #666666;
+}
+
+/* 14. CONTACT BANNER */
+
+.contact-banner {
+    background: #faf8f3;
+    border-color: #eee8dc;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+}
+
+.contact-banner h2 {
+    color: #252525;
+}
+
+.contact-banner p {
+    color: #666666;
+}
+
+.contact-banner-button {
+    background: #bd902f;
+    color: #ffffff;
+}
+
+.contact-banner-button:hover {
+    background: #a87919;
+    color: #ffffff;
+}
+
+/* 15. FOOTER */
+
+.footer,
+footer {
+    background: #252525;
+    border-top: 3px solid #bd902f;
+    color: #ffffff;
+}
+
+.footer .logo {
+    color: #ffffff;
+}
+
+.footer-brand p {
+    color: #cccccc;
+}
+
+.footer-links a {
+    color: #dddddd;
+}
+
+.footer-links a:hover {
+    color: #e2bb60;
+}
+
+.footer-contact {
+    color: #e2bb60;
+}
+
+.footer-socials a {
+    display: inline-block;
+    margin-right: 12px;
+    margin-bottom: 8px;
+    color: #dddddd;
+}
+
+.footer-socials > p {
+    color: #e2bb60;
+}
+
+.footer-bottom {
+    border-top-color: #444444;
+}
+
+.footer-bottom p {
+    color: #cccccc;
+}
+
+.footer-bottom span {
+    color: #e2bb60;
+}
+
+/* 16. MOBILE NAVIGATION */
+
+@media (max-width: 700px) {
+
+    .nav-links {
+        background: #ffffff;
+        border-bottom: 1px solid #eee8dc;
+        box-shadow: 0 12px 20px rgba(0, 0, 0, 0.06);
+    }
+
+    .nav-links a {
+        color: #333333;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+        color: #bd902f;
+    }
+
+    .hero {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .hero-socials {
+        margin-top: 25px;
+    }
+
+    .social-links {
+        gap: 14px;
+    }
+
+    .profile-caption {
+        bottom: 12px;
+        font-size: 0.68rem;
+    }
+
+    .featured-project {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-image-link,
+    .featured-image-link img {
+        min-height: 230px;
+        max-height: 300px;
+    }
+
+    .featured-project-content {
+        padding: 25px;
+    }
+
+    .featured-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .home-cta {
+        padding: 65px 6%;
+    }
+
+    .footer {
+        background: #252525;
+    }
+}
+
+/* 17. SMALL PHONE ADJUSTMENTS */
+
+@media (max-width: 400px) {
+
+    .social-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .featured-project-content {
+        padding: 20px;
+    }
+
+    .profile-caption {
+        letter-spacing: 0.5px;
+        padding: 10px 12px;
+    }
+}
+
+/* 18. ACCESSIBILITY */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 2px solid #bd902f;
+    outline-offset: 4px;
+}
+/* SOCIAL MEDIA ICONS */
+.social-links a,
+.footer-socials a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.social-links a svg,
+.footer-socials a svg {
+    width: 22px;
+    height: 22px;
+    display: block;
+}
+
+.social-links a:hover,
+.footer-socials a:hover {
+    transform: translateY(-5px);
+    color: #ffffff;
+    background: #bd902f;
+}
+
+/* INSPIRING MESSAGE SECTION */
+.inspiration-section {
+    padding: 90px 20px;
+    background: #faf8f3;
+    text-align: center;
+}
+
+.inspiration-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.inspiration-section .section-label {
+    color: #bd902f;
+    font-weight: 800;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.inspiration-section h2 {
+    font-size: clamp(30px, 5vw, 45px);
+    color: #252525;
+    margin: 18px 0;
+}
+
+.inspiration-section h2 span {
+    color: #bd902f;
+}
+
+.inspiration-section p {
+    max-width: 720px;
+    margin: 0 auto;
+    color: #666666;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+.inspiration-quote {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 18px 25px;
+    border-left: 4px solid #bd902f;
+    background: #ffffff;
+    color: #a87919;
+    font-style: italic;
+    font-weight: 600;
+    line-height: 1.7;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+@media (max-width: 600px) {
+    .inspiration-section {
+        padding: 65px 20px;
+    }
+}
+/* PREMIUM AHT LOGO */
+.logo {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #252525;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.logo span {
+    color: #bd902f;
+    font-size: 40px;
+}
+
+.logo:hover {
+    color: #bd902f;
+    transform: scale(1.05);
+}
+/* FINAL PREMIUM AHT LOGO */
+.logo {
+    font-family: 'Playfair Display', Georgia, serif !important;
+    font-size: 38px !important;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #252525;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.logo span {
+    color: #bd902f;
+    font-size: 44px;
+}
+
+.footer .logo {
+    color: #ffffff;
+}
+
+.logo:hover {
+    color: #bd902f;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+    .logo {
+        font-size: 32px !important;
+    }
+
+    .logo span {
+        font-size: 38px;
+    }
+}
